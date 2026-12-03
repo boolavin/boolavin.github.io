@@ -106,6 +106,36 @@ h2.section { font-size: 22px; margin: 40px 0 16px; }
 .langs li { background: var(--soft); border-radius: 999px; padding: 3px 12px; font-size: 14px; margin: 0; }
 .doc { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 10px 28px 24px; margin: 24px 0; }
 .doc h1 { font-size: 28px; line-height: 1.25; } .doc h2 { font-size: 19px; margin-top: 1.6em; }
+.verbs-cta { display: flex; gap: 16px; align-items: center; background: var(--card); border: 1px solid var(--line);
+             border-radius: 20px; padding: 18px 20px; margin: 24px 0; box-shadow: var(--shadow); flex-wrap: wrap; }
+.verbs-cta img { width: 64px; height: 64px; border-radius: 16px; }
+.verbs-cta div { flex: 1; min-width: 220px; }
+.verbs-cta b { display: block; font-size: 17px; }
+.verbs-cta span { color: var(--muted); font-size: 15px; }
+.table-box { background: var(--card); border: 1px solid var(--line); border-radius: 20px; overflow-x: auto; margin: 0 0 12px; }
+table.verbs { width: 100%; border-collapse: collapse; font-size: 15px; overflow-wrap: normal; }
+table.verbs td:nth-child(-n+3) { white-space: nowrap; }
+table.verbs th { text-align: left; font-size: 13px; letter-spacing: .03em; color: var(--muted); font-weight: 600;
+                 background: var(--soft); padding: 10px 12px; position: sticky; top: 0; }
+table.verbs td { padding: 8px 12px; border-top: 1px solid var(--line); vertical-align: top; }
+table.verbs td:first-child { font-weight: 700; }
+table.verbs .tr { color: var(--muted); font-size: 13px; white-space: nowrap; }
+table.verbs .tl { color: var(--muted); }
+table.verbs small { color: var(--muted); font-size: 11px; font-weight: 600; margin-left: 3px; }
+.letters { display: flex; flex-wrap: wrap; gap: 4px; margin: 0 0 12px; }
+.letters a { min-width: 30px; text-align: center; padding: 3px 6px; border-radius: 8px; background: var(--soft); font-weight: 600; font-size: 14px; }
+.search { width: 100%; max-width: 360px; padding: 10px 14px; border-radius: 12px; border: 1px solid var(--line);
+          background: var(--card); color: var(--text); font: inherit; margin: 0 0 12px; }
+#none { display: none; padding: 14px; color: var(--muted); }
+.res { display: flex; gap: 16px; align-items: center; background: var(--card); border: 1px solid var(--line); border-radius: 20px;
+       padding: 18px 20px; color: var(--text); box-shadow: var(--shadow); }
+.res:hover { text-decoration: none; border-color: var(--accent); }
+.res b { display: block; } .res span { color: var(--muted); font-size: 15px; }
+.res .ico { font-size: 28px; }
+@media (max-width: 700px) { table.verbs .tr { display: none; } table.verbs td, table.verbs th { padding: 7px 6px; }
+  table.verbs { font-size: 14px; } table.verbs .tl { font-size: 13px; min-width: 110px; }
+  table.verbs th { position: static; } }
+@media (max-width: 420px) { .wrap { padding: 0 12px; } table.verbs { font-size: 13px; } table.verbs td, table.verbs th { padding: 7px 5px; } }
 footer { border-top: 1px solid var(--line); margin-top: 48px; padding: 24px 0 40px; color: var(--muted); font-size: 14px; }
 footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; }
 @media (max-width: 560px) {
@@ -205,6 +235,10 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: s
     <div class="actions"><span class="soon">Yakında Google Play&#x27;de</span><a class="more" href="../ielts/">Ayrıntılar →</a></div>
   </div>
 </article>
+</div>
+<h2 class="section">Ücretsiz kaynaklar</h2>
+<div class="grid">
+  <a class="res" href="../tr/irregular-verbs/"><span class="ico">📋</span><div><b>Düzensiz fiiller listesi</b><span>264 düzensiz fiilin hepsi tek tabloda, okunuşları ve anlamlarıyla.</span></div></a>
 </div>
 </div>
 </main>
