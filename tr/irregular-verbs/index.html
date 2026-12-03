@@ -88,7 +88,8 @@ h2.section { font-size: 22px; margin: 40px 0 16px; }
 .btn { display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 12px;
        background: var(--accent); color: var(--accent-text); font-weight: 600; font-size: 15px; }
 .btn:hover { text-decoration: none; filter: brightness(1.08); }
-.btn svg { width: 15px; height: 15px; fill: currentColor; }
+.badge { display: inline-block; line-height: 0; }
+.badge img { height: 50px; width: auto; }
 .more { font-weight: 600; font-size: 15px; padding: 10px 4px; }
 .btn.ghost { background: transparent; color: var(--accent); border: 1px solid var(--line); }
 .soon { display: inline-block; padding: 8px 14px; border-radius: 12px; background: var(--soft);
@@ -108,7 +109,7 @@ h2.section { font-size: 22px; margin: 40px 0 16px; }
 .doc h1 { font-size: 28px; line-height: 1.25; } .doc h2 { font-size: 19px; margin-top: 1.6em; }
 .verbs-cta { display: flex; gap: 16px; align-items: center; background: var(--card); border: 1px solid var(--line);
              border-radius: 20px; padding: 18px 20px; margin: 24px 0; box-shadow: var(--shadow); flex-wrap: wrap; }
-.verbs-cta img { width: 64px; height: 64px; border-radius: 16px; }
+.verbs-cta > img { width: 64px; height: 64px; border-radius: 16px; }
 .verbs-cta div { flex: 1; min-width: 220px; }
 .verbs-cta b { display: block; font-size: 17px; }
 .verbs-cta span { color: var(--muted); font-size: 15px; }
@@ -132,6 +133,15 @@ table.verbs small { color: var(--muted); font-size: 11px; font-weight: 600; marg
 .res:hover { text-decoration: none; border-color: var(--accent); }
 .res b { display: block; } .res span { color: var(--muted); font-size: 15px; }
 .res .ico { font-size: 28px; }
+table.verbs .ph { display: block; color: var(--muted); font-size: 13px; font-weight: 400; white-space: nowrap; }
+table.pv td:first-child { white-space: nowrap; width: 1%; }
+table.pv td:nth-child(2), table.idioms td:nth-child(3) { white-space: normal; }
+table.pv ol { margin: 0; padding-left: 20px; } table.pv ol.one { list-style: none; padding-left: 0; }
+table.pv li { margin: 0 0 6px; } table.pv li:last-child { margin: 0; }
+table.pv i { display: block; color: var(--muted); font-size: 14px; } table.pv i b { color: var(--text); font-weight: 600; }
+table.idioms td:first-child { width: 1%; padding-right: 0; } table.idioms .em { font-size: 20px; }
+table.idioms td:nth-child(2) { font-weight: 700; white-space: normal; min-width: 150px; width: 34%; }
+.chips a { min-width: 0; padding: 4px 10px; font-weight: 500; }
 @media (max-width: 700px) { table.verbs .tr { display: none; } table.verbs td, table.verbs th { padding: 7px 6px; }
   table.verbs { font-size: 14px; } table.verbs .tl { font-size: 13px; min-width: 110px; }
   table.verbs th { position: static; } }
@@ -168,7 +178,7 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: s
   <h1>İngilizce düzensiz fiiller</h1>
   <p>Past Simple ve Past Participle halleri, okunuşları ve Türkçe anlamlarıyla 264 düzensiz fiil. Amerikan ve İngiliz İngilizcesinde farklı olan hallerde iki biçim de verilmiştir.</p>
 </section>
-<div class="verbs-cta"><img src="../../eiv/icon.png" alt="" width="64" height="64"><div><b>Kalıcı olarak öğrenin</b><span>Ücretsiz &quot;İngilizce Düzensiz Fiiller&quot; uygulaması hepsini kartlar, testler ve aralıklı tekrarla, Amerikan ve İngiliz telaffuzuyla öğretir.</span></div><a class="btn" href="https://play.google.com/store/apps/details?id=com.boolawin.eiv&amp;referrer=utm_source%3Dboolawin_site%26utm_medium%3Dwebsite%26utm_campaign%3Dirregular_verbs_tr" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2.5v19l16-9.5z"/></svg>Google Play&#x27;den indirin</a></div>
+<div class="verbs-cta"><img src="../../eiv/icon.png" alt="" width="64" height="64"><div><b>Kalıcı olarak öğrenin</b><span>Ücretsiz &quot;İngilizce Düzensiz Fiiller&quot; uygulaması hepsini kartlar, testler ve aralıklı tekrarla, Amerikan ve İngiliz telaffuzuyla öğretir.</span></div><a class="badge" href="https://play.google.com/store/apps/details?id=com.boolawin.eiv&amp;referrer=utm_source%3Dboolawin_site%26utm_medium%3Dwebsite%26utm_campaign%3Dirregular_verbs_tr" rel="noopener"><img src="../../badge/tr.png" alt="Google Play&#x27;den indirin" width="646" height="250"></a></div>
 <h2 class="section">En sık kullanılan 50 düzensiz fiil</h2>
 <div class="table-box"><table class="verbs"><thead><tr><th>Mastar (V1)</th><th>Past Simple</th><th>Past Participle</th><th class="tr">Okunuş</th><th>Anlamı</th></tr></thead><tbody>
 <tr data-s="be was/were was/were been been olmak"><td>be</td><td>was/were</td><td>been</td><td class="tr">[ bi - wʌz/wɜr - bɪn ]</td><td class="tl">olmak</td></tr>
@@ -225,7 +235,7 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: s
 <h2 class="section" id="all">A&#x27;dan Z&#x27;ye tüm düzensiz fiiller</h2>
 <input class="search" id="q" type="search" placeholder="Fiil ara" aria-label="Fiil ara">
 <nav class="letters"><a href="#a">A</a><a href="#b">B</a><a href="#c">C</a><a href="#d">D</a><a href="#e">E</a><a href="#f">F</a><a href="#g">G</a><a href="#h">H</a><a href="#i">I</a><a href="#k">K</a><a href="#l">L</a><a href="#m">M</a><a href="#o">O</a><a href="#p">P</a><a href="#q">Q</a><a href="#r">R</a><a href="#s">S</a><a href="#t">T</a><a href="#u">U</a><a href="#w">W</a></nav>
-<div class="table-box"><table class="verbs"><thead><tr><th>Mastar (V1)</th><th>Past Simple</th><th>Past Participle</th><th class="tr">Okunuş</th><th>Anlamı</th></tr></thead><tbody id="rows">
+<div class="table-box"><table class="verbs"><thead><tr><th>Mastar (V1)</th><th>Past Simple</th><th>Past Participle</th><th class="tr">Okunuş</th><th>Anlamı</th></tr></thead><tbody class="rows">
 <tr id="a" data-s="arise arose arose arisen arisen ortaya çıkmak"><td>arise</td><td>arose</td><td>arisen</td><td class="tr">[ əˈraɪz - əˈroʊz - əˈrɪzən ]</td><td class="tl">ortaya çıkmak</td></tr>
 <tr data-s="awake awoke awoke awoken awoken uyandırmak"><td>awake</td><td>awoke</td><td>awoken</td><td class="tr">[ əˈweɪk - əˈwoʊk - əˈwoʊkən ]</td><td class="tl">uyandırmak</td></tr>
 <tr id="b" data-s="be was/were was/were been been olmak"><td>be</td><td>was/were</td><td>been</td><td class="tr">[ bi - wʌz/wɜr - bɪn ]</td><td class="tl">olmak</td></tr>
@@ -490,15 +500,17 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: s
 <tr data-s="withstand withstood withstood withstood withstood karşı koymak"><td>withstand</td><td>withstood</td><td>withstood</td><td class="tr">[ wɪðˈstænd - wɪðˈstʊd - wɪðˈstʊd ]</td><td class="tl">karşı koymak</td></tr>
 <tr data-s="wring wrung wrung wrung wrung acıtmak, burmak, sıkmak"><td>wring</td><td>wrung</td><td>wrung</td><td class="tr">[ rɪŋ - rʌŋ - rʌŋ ]</td><td class="tl">acıtmak, burmak, sıkmak</td></tr>
 <tr data-s="write wrote wrote written written yazmak"><td>write</td><td>wrote</td><td>written</td><td class="tr">[ raɪt - roʊt - ˈrɪtən ]</td><td class="tl">yazmak</td></tr>
-</tbody></table><div id="none">Fiil bulunamadı</div></div>
-<div class="verbs-cta"><img src="../../eiv/icon.png" alt="" width="64" height="64"><div><b>Kalıcı olarak öğrenin</b><span>Ücretsiz &quot;İngilizce Düzensiz Fiiller&quot; uygulaması hepsini kartlar, testler ve aralıklı tekrarla, Amerikan ve İngiliz telaffuzuyla öğretir.</span></div><a class="btn" href="https://play.google.com/store/apps/details?id=com.boolawin.eiv&amp;referrer=utm_source%3Dboolawin_site%26utm_medium%3Dwebsite%26utm_campaign%3Dirregular_verbs_tr" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2.5v19l16-9.5z"/></svg>Google Play&#x27;den indirin</a></div>
+</tbody></table></div>
+<div id="none">Sonuç bulunamadı</div>
+<div class="verbs-cta"><img src="../../eiv/icon.png" alt="" width="64" height="64"><div><b>Kalıcı olarak öğrenin</b><span>Ücretsiz &quot;İngilizce Düzensiz Fiiller&quot; uygulaması hepsini kartlar, testler ve aralıklı tekrarla, Amerikan ve İngiliz telaffuzuyla öğretir.</span></div><a class="badge" href="https://play.google.com/store/apps/details?id=com.boolawin.eiv&amp;referrer=utm_source%3Dboolawin_site%26utm_medium%3Dwebsite%26utm_campaign%3Dirregular_verbs_tr" rel="noopener"><img src="../../badge/tr.png" alt="Google Play&#x27;den indirin" width="646" height="250"></a></div>
 </div>
 <script>
 document.getElementById('q').addEventListener('input', function () {
   var q = this.value.trim().toLowerCase(), shown = 0;
-  document.querySelectorAll('#rows tr').forEach(function (r) {
+  document.querySelectorAll('.rows tr').forEach(function (r) {
     var on = !q || r.dataset.s.indexOf(q) >= 0; r.hidden = !on; if (on) shown++;
   });
+  document.querySelectorAll('.grp').forEach(function (g) { g.hidden = !g.querySelector('.rows tr:not([hidden])'); });
   document.getElementById('none').style.display = shown ? 'none' : 'block';
 });
 </script>

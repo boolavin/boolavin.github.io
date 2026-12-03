@@ -88,7 +88,8 @@ h2.section { font-size: 22px; margin: 40px 0 16px; }
 .btn { display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 12px;
        background: var(--accent); color: var(--accent-text); font-weight: 600; font-size: 15px; }
 .btn:hover { text-decoration: none; filter: brightness(1.08); }
-.btn svg { width: 15px; height: 15px; fill: currentColor; }
+.badge { display: inline-block; line-height: 0; }
+.badge img { height: 50px; width: auto; }
 .more { font-weight: 600; font-size: 15px; padding: 10px 4px; }
 .btn.ghost { background: transparent; color: var(--accent); border: 1px solid var(--line); }
 .soon { display: inline-block; padding: 8px 14px; border-radius: 12px; background: var(--soft);
@@ -108,7 +109,7 @@ h2.section { font-size: 22px; margin: 40px 0 16px; }
 .doc h1 { font-size: 28px; line-height: 1.25; } .doc h2 { font-size: 19px; margin-top: 1.6em; }
 .verbs-cta { display: flex; gap: 16px; align-items: center; background: var(--card); border: 1px solid var(--line);
              border-radius: 20px; padding: 18px 20px; margin: 24px 0; box-shadow: var(--shadow); flex-wrap: wrap; }
-.verbs-cta img { width: 64px; height: 64px; border-radius: 16px; }
+.verbs-cta > img { width: 64px; height: 64px; border-radius: 16px; }
 .verbs-cta div { flex: 1; min-width: 220px; }
 .verbs-cta b { display: block; font-size: 17px; }
 .verbs-cta span { color: var(--muted); font-size: 15px; }
@@ -132,6 +133,15 @@ table.verbs small { color: var(--muted); font-size: 11px; font-weight: 600; marg
 .res:hover { text-decoration: none; border-color: var(--accent); }
 .res b { display: block; } .res span { color: var(--muted); font-size: 15px; }
 .res .ico { font-size: 28px; }
+table.verbs .ph { display: block; color: var(--muted); font-size: 13px; font-weight: 400; white-space: nowrap; }
+table.pv td:first-child { white-space: nowrap; width: 1%; }
+table.pv td:nth-child(2), table.idioms td:nth-child(3) { white-space: normal; }
+table.pv ol { margin: 0; padding-left: 20px; } table.pv ol.one { list-style: none; padding-left: 0; }
+table.pv li { margin: 0 0 6px; } table.pv li:last-child { margin: 0; }
+table.pv i { display: block; color: var(--muted); font-size: 14px; } table.pv i b { color: var(--text); font-weight: 600; }
+table.idioms td:first-child { width: 1%; padding-right: 0; } table.idioms .em { font-size: 20px; }
+table.idioms td:nth-child(2) { font-weight: 700; white-space: normal; min-width: 150px; width: 34%; }
+.chips a { min-width: 0; padding: 4px 10px; font-weight: 500; }
 @media (max-width: 700px) { table.verbs .tr { display: none; } table.verbs td, table.verbs th { padding: 7px 6px; }
   table.verbs { font-size: 14px; } table.verbs .tl { font-size: 13px; min-width: 110px; }
   table.verbs th { position: static; } }
@@ -169,7 +179,7 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: s
   <div>
     <h1>Verbos irregulares ingleses</h1>
     <p>Aprenda mais de 260 verbos irregulares com pronúncia americana e britânica.</p>
-    <div class="actions"><a class="btn" href="https://play.google.com/store/apps/details?id=com.boolawin.eiv&amp;referrer=utm_source%3Dboolawin_site%26utm_medium%3Dwebsite%26utm_campaign%3Deiv_pt" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2.5v19l16-9.5z"/></svg>Disponível no Google Play</a></div>
+    <div class="actions"><a class="badge" href="https://play.google.com/store/apps/details?id=com.boolawin.eiv&amp;referrer=utm_source%3Dboolawin_site%26utm_medium%3Dwebsite%26utm_campaign%3Deiv_pt" rel="noopener"><img src="../../badge/pt.png" alt="Disponível no Google Play" width="646" height="250"></a></div>
   </div>
 </section>
 <div class="shots">
@@ -221,7 +231,7 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: s
 </ul>
 <p class="meta">Android · Grátis · <a href="../../eiv/privacy.html" hreflang="en">Política de privacidade</a></p>
 </section>
-<div class="actions"><a class="btn" href="https://play.google.com/store/apps/details?id=com.boolawin.eiv&amp;referrer=utm_source%3Dboolawin_site%26utm_medium%3Dwebsite%26utm_campaign%3Deiv_pt" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2.5v19l16-9.5z"/></svg>Disponível no Google Play</a><a class="btn ghost" href="../../pt/">Todos os apps</a></div>
+<div class="actions"><a class="badge" href="https://play.google.com/store/apps/details?id=com.boolawin.eiv&amp;referrer=utm_source%3Dboolawin_site%26utm_medium%3Dwebsite%26utm_campaign%3Deiv_pt" rel="noopener"><img src="../../badge/pt.png" alt="Disponível no Google Play" width="646" height="250"></a><a class="btn ghost" href="../../pt/">Todos os apps</a></div>
 </div>
 </div>
 </main>
