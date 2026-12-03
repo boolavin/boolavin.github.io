@@ -30,10 +30,28 @@ body { margin: 0; background: var(--bg); color: var(--text); overflow-wrap: anyw
 a { color: var(--accent); text-decoration: none; } a:hover { text-decoration: underline; }
 .wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
 .narrow { max-width: 780px; }
+.col { max-width: 780px; }
 header.top { padding: 18px 0 0; }
+header.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .brand { display: inline-flex; align-items: center; gap: 10px; color: var(--text); font-weight: 700; font-size: 18px; }
 .brand:hover { text-decoration: none; }
 .brand img { width: 30px; height: 30px; }
+details.lang { position: relative; font-size: 15px; }
+details.lang summary { list-style: none; cursor: pointer; padding: 6px 12px; border: 1px solid var(--line);
+                       border-radius: 10px; color: var(--muted); user-select: none; }
+details.lang summary::-webkit-details-marker { display: none; }
+details.lang summary svg { width: 15px; height: 15px; vertical-align: -2px; margin-right: 6px; fill: none;
+                           stroke: currentColor; stroke-width: 1.6; }
+details.lang[open] summary { color: var(--text); }
+details.lang .menu { position: absolute; right: 0; top: calc(100% + 6px); z-index: 5; background: var(--card);
+                     border: 1px solid var(--line); border-radius: 12px; box-shadow: var(--shadow);
+                     padding: 6px; min-width: 190px; display: grid; }
+details.lang .menu a { color: var(--text); padding: 6px 10px; border-radius: 8px; }
+details.lang .menu a:hover { background: var(--soft); text-decoration: none; }
+details.lang .menu a[aria-current] { font-weight: 700; }
+.suggest { display: none; margin: 14px 0 0; padding: 10px 14px; border-radius: 12px; background: var(--soft); font-size: 15px; }
+.suggest.on { display: flex; justify-content: space-between; gap: 12px; align-items: center; }
+.suggest button { background: none; border: 0; color: var(--muted); font-size: 18px; cursor: pointer; line-height: 1; }
 .hero { padding: 40px 0 12px; }
 .hero h1 { font-size: clamp(30px, 5vw, 46px); line-height: 1.15; margin: 0 0 14px; letter-spacing: -.02em; }
 .hero p { font-size: 19px; color: var(--muted); margin: 0; max-width: 660px; }
@@ -60,7 +78,6 @@ h2.section { font-size: 22px; margin: 40px 0 16px; }
 .btn:hover { text-decoration: none; filter: brightness(1.08); }
 .btn svg { width: 15px; height: 15px; fill: currentColor; }
 .more { font-weight: 600; font-size: 15px; padding: 10px 4px; }
-.col { max-width: 780px; }
 .btn.ghost { background: transparent; color: var(--accent); border: 1px solid var(--line); }
 .soon { display: inline-block; padding: 8px 14px; border-radius: 12px; background: var(--soft);
         color: var(--muted); font-size: 14px; font-weight: 600; }

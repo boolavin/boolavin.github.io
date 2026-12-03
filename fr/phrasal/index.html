@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Phrasal Verbs : verbes anglais — application Android</title>
+  <meta name="description" content="250+ phrasal verbs anglais : sens, exemples, images, audio et quiz">
+  <link rel="canonical" href="https://boolavin.github.io/fr/phrasal/">
+  <link rel="alternate" hreflang="en" href="https://boolavin.github.io/phrasal/">
+  <link rel="alternate" hreflang="es" href="https://boolavin.github.io/es/phrasal/">
+  <link rel="alternate" hreflang="fr" href="https://boolavin.github.io/fr/phrasal/">
+  <link rel="alternate" hreflang="ru" href="https://boolavin.github.io/ru/phrasal/">
+  <link rel="alternate" hreflang="uk" href="https://boolavin.github.io/uk/phrasal/">
+  <link rel="alternate" hreflang="de" href="https://boolavin.github.io/de/phrasal/">
+  <link rel="alternate" hreflang="pt" href="https://boolavin.github.io/pt/phrasal/">
+  <link rel="alternate" hreflang="x-default" href="https://boolavin.github.io/phrasal/">
+  <meta property="og:title" content="Phrasal Verbs : verbes anglais — application Android">
+  <meta property="og:url" content="https://boolavin.github.io/fr/phrasal/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Boolawin">
+  <meta property="og:description" content="250+ phrasal verbs anglais : sens, exemples, images, audio et quiz">
+  <meta property="og:image" content="https://boolavin.github.io/fr/phrasal/feature.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+  <meta name="color-scheme" content="light dark">
+  <style>
+:root {
+  --bg: #f6f7fb; --card: #fff; --text: #1b1d28; --muted: #5d6275; --line: #e4e6ef;
+  --accent: #3b5bdb; --accent-text: #fff; --soft: #eef1fd;
+  --shadow: 0 1px 2px rgba(20,24,40,.06), 0 8px 24px rgba(20,24,40,.06);
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #111318; --card: #1b1e26; --text: #e8e9ee; --muted: #a2a7b8; --line: #2c303b;
+          --accent: #8ea6ff; --accent-text: #0d1020; --soft: #222838; --shadow: none; }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--text); overflow-wrap: anywhere;
+       font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+a { color: var(--accent); text-decoration: none; } a:hover { text-decoration: underline; }
+.wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+.narrow { max-width: 780px; }
+.col { max-width: 780px; }
+header.top { padding: 18px 0 0; }
+header.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.brand { display: inline-flex; align-items: center; gap: 10px; color: var(--text); font-weight: 700; font-size: 18px; }
+.brand:hover { text-decoration: none; }
+.brand img { width: 30px; height: 30px; }
+details.lang { position: relative; font-size: 15px; }
+details.lang summary { list-style: none; cursor: pointer; padding: 6px 12px; border: 1px solid var(--line);
+                       border-radius: 10px; color: var(--muted); user-select: none; }
+details.lang summary::-webkit-details-marker { display: none; }
+details.lang summary svg { width: 15px; height: 15px; vertical-align: -2px; margin-right: 6px; fill: none;
+                           stroke: currentColor; stroke-width: 1.6; }
+details.lang[open] summary { color: var(--text); }
+details.lang .menu { position: absolute; right: 0; top: calc(100% + 6px); z-index: 5; background: var(--card);
+                     border: 1px solid var(--line); border-radius: 12px; box-shadow: var(--shadow);
+                     padding: 6px; min-width: 190px; display: grid; }
+details.lang .menu a { color: var(--text); padding: 6px 10px; border-radius: 8px; }
+details.lang .menu a:hover { background: var(--soft); text-decoration: none; }
+details.lang .menu a[aria-current] { font-weight: 700; }
+.suggest { display: none; margin: 14px 0 0; padding: 10px 14px; border-radius: 12px; background: var(--soft); font-size: 15px; }
+.suggest.on { display: flex; justify-content: space-between; gap: 12px; align-items: center; }
+.suggest button { background: none; border: 0; color: var(--muted); font-size: 18px; cursor: pointer; line-height: 1; }
+.hero { padding: 40px 0 12px; }
+.hero h1 { font-size: clamp(30px, 5vw, 46px); line-height: 1.15; margin: 0 0 14px; letter-spacing: -.02em; }
+.hero p { font-size: 19px; color: var(--muted); margin: 0; max-width: 660px; }
+.points { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin: 28px 0 0; }
+.point { background: var(--soft); border-radius: 16px; padding: 16px 18px; }
+.point b { display: block; margin-bottom: 2px; }
+.point span { color: var(--muted); font-size: 15px; }
+h2.section { font-size: 22px; margin: 40px 0 16px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 20px; overflow: hidden;
+        box-shadow: var(--shadow); display: flex; flex-direction: column; }
+.card .banner { display: block; aspect-ratio: 1024 / 500; background: var(--soft); }
+.card .banner img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.card .body { padding: 18px 20px 20px; display: flex; flex-direction: column; gap: 12px; flex: 1; }
+.app-head { display: flex; align-items: center; gap: 14px; }
+.app-head img { width: 56px; height: 56px; border-radius: 14px; flex: none; }
+.app-head h3 { margin: 0; font-size: 18px; line-height: 1.3; }
+.app-head h3 a { color: var(--text); }
+.meta { color: var(--muted); font-size: 14px; }
+.card p.short { margin: 0; flex: 1; }
+.actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 0; }
+.btn { display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 12px;
+       background: var(--accent); color: var(--accent-text); font-weight: 600; font-size: 15px; }
+.btn:hover { text-decoration: none; filter: brightness(1.08); }
+.btn svg { width: 15px; height: 15px; fill: currentColor; }
+.more { font-weight: 600; font-size: 15px; padding: 10px 4px; }
+.btn.ghost { background: transparent; color: var(--accent); border: 1px solid var(--line); }
+.soon { display: inline-block; padding: 8px 14px; border-radius: 12px; background: var(--soft);
+        color: var(--muted); font-size: 14px; font-weight: 600; }
+.app-hero { display: flex; gap: 22px; align-items: center; padding: 28px 0 4px; flex-wrap: wrap; }
+.app-hero > img { width: 112px; height: 112px; border-radius: 26px; box-shadow: var(--shadow); }
+.app-hero h1 { margin: 0 0 6px; font-size: clamp(26px, 4vw, 36px); line-height: 1.2; letter-spacing: -.01em; }
+.app-hero p { margin: 0 0 14px; color: var(--muted); font-size: 18px; }
+.shots { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 20px 2px 16px; }
+.shots img { height: 440px; width: auto; border-radius: 16px; scroll-snap-align: start; border: 1px solid var(--line); }
+.desc { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 6px 28px 18px; margin: 12px 0 20px; }
+.desc h3 { font-size: 14px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin: 24px 0 6px; }
+.desc ul { padding-left: 20px; } .desc li { margin: 4px 0; }
+.langs { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 16px; padding: 0 !important; list-style: none; }
+.langs li { background: var(--soft); border-radius: 999px; padding: 3px 12px; font-size: 14px; margin: 0; }
+.doc { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 10px 28px 24px; margin: 24px 0; }
+.doc h1 { font-size: 28px; line-height: 1.25; } .doc h2 { font-size: 19px; margin-top: 1.6em; }
+footer { border-top: 1px solid var(--line); margin-top: 48px; padding: 24px 0 40px; color: var(--muted); font-size: 14px; }
+footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; }
+@media (max-width: 560px) {
+  .shots img { height: 360px; }
+  .desc, .doc { padding-left: 18px; padding-right: 18px; }
+  .app-hero > img { width: 88px; height: 88px; border-radius: 20px; }
+}
+</style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "Phrasal Verbs : verbes anglais", "description": "250+ phrasal verbs anglais : sens, exemples, images, audio et quiz", "operatingSystem": "Android", "applicationCategory": "EducationalApplication", "image": "https://boolavin.github.io/phrasal/icon.png", "url": "https://boolavin.github.io/fr/phrasal/", "inLanguage": ["en", "ru", "es", "pt", "de", "fr", "it", "uk"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Boolawin", "url": "https://boolavin.github.io/"}, "installUrl": "https://play.google.com/store/apps/details?id=com.boolawin.phrasal"}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../fr/"><img src="../../favicon.svg" alt="">Boolawin</a>
+  <details class="lang"><summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg>Français</summary>
+    <nav class="menu">
+      <a href="../../phrasal/" lang="en" hreflang="en">English</a>
+      <a href="../../es/phrasal/" lang="es" hreflang="es">Español</a>
+      <a href="../../fr/phrasal/" lang="fr" hreflang="fr" aria-current="page">Français</a>
+      <a href="../../ru/phrasal/" lang="ru" hreflang="ru">Русский</a>
+      <a href="../../uk/phrasal/" lang="uk" hreflang="uk">Українська</a>
+      <a href="../../de/phrasal/" lang="de" hreflang="de">Deutsch</a>
+      <a href="../../id/" lang="id" hreflang="id">Bahasa Indonesia</a>
+      <a href="../../tr/" lang="tr" hreflang="tr">Türkçe</a>
+      <a href="../../pt/phrasal/" lang="pt" hreflang="pt">Português</a>
+    </nav></details>
+</div></header>
+<main>
+<div class="wrap">
+<section class="app-hero">
+  <img src="../../phrasal/icon.png" alt="" width="112" height="112">
+  <div>
+    <h1>Phrasal Verbs : verbes anglais</h1>
+    <p>250+ phrasal verbs anglais : sens, exemples, images, audio et quiz</p>
+    <div class="actions"><a class="btn" href="https://play.google.com/store/apps/details?id=com.boolawin.phrasal&amp;referrer=utm_source%3Dboolawin_site%26utm_medium%3Dwebsite%26utm_campaign%3Dphrasal_fr" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2.5v19l16-9.5z"/></svg>Disponible sur Google Play</a></div>
+  </div>
+</section>
+<div class="shots">
+  <img src="../../fr/phrasal/shots/01.webp" alt="Capture d&#x27;écran 1 : Phrasal Verbs : verbes anglais" loading="lazy" width="432" height="768">
+  <img src="../../fr/phrasal/shots/02.webp" alt="Capture d&#x27;écran 2 : Phrasal Verbs : verbes anglais" loading="lazy" width="432" height="768">
+  <img src="../../fr/phrasal/shots/03.webp" alt="Capture d&#x27;écran 3 : Phrasal Verbs : verbes anglais" loading="lazy" width="432" height="768">
+  <img src="../../fr/phrasal/shots/04.webp" alt="Capture d&#x27;écran 4 : Phrasal Verbs : verbes anglais" loading="lazy" width="432" height="768">
+  <img src="../../fr/phrasal/shots/05.webp" alt="Capture d&#x27;écran 5 : Phrasal Verbs : verbes anglais" loading="lazy" width="432" height="768">
+  <img src="../../fr/phrasal/shots/06.webp" alt="Capture d&#x27;écran 6 : Phrasal Verbs : verbes anglais" loading="lazy" width="432" height="768">
+  <img src="../../fr/phrasal/shots/07.webp" alt="Capture d&#x27;écran 7 : Phrasal Verbs : verbes anglais" loading="lazy" width="432" height="768">
+  <img src="../../fr/phrasal/shots/08.webp" alt="Capture d&#x27;écran 8 : Phrasal Verbs : verbes anglais" loading="lazy" width="432" height="768">
+</div>
+<div class="col">
+<section class="desc">
+<p>Apprenez les phrasal verbs anglais (verbes à particule) tels qu'ils sont vraiment utilisés : get up, give up, look after, put off, run into et plus de 250 autres. Plus de 550 sens, chacun avec une phrase d'exemple, une image et l'audio.</p>
+<p>Les phrasal verbs sont partout dans l'anglais parlé, et un même verbe peut avoir plusieurs sens. L'application enseigne chaque sens séparément, le montre en contexte et vous aide à le retenir durablement.</p>
+<h3>CONTENU</h3>
+<ul>
+  <li>258 phrasal verbs courants et 553 sens</li>
+  <li>Une définition, une phrase d'exemple et une image pour chaque sens</li>
+  <li>Transcription phonétique et prononciation audio</li>
+  <li>Indications : verbe séparable / intransitif</li>
+  <li>Traduction des sens et des exemples en français</li>
+  <li>Recherche rapide et favoris</li>
+</ul>
+<h3>ENTRAÎNEMENT PAR RÉPÉTITION ESPACÉE</h3>
+<ul>
+  <li>Cartes mémoire : retrouvez le sens, puis indiquez si vous vous en souveniez bien</li>
+  <li>Quiz : construisez de vraies phrases en choisissant le bon phrasal verb</li>
+  <li>Planning intelligent (algorithme SuperMemo 2) : de nouveaux verbes chaque jour et des révisions juste avant que vous ne les oubliiez</li>
+  <li>Statistiques : verbes appris, bien retenus et mal retenus</li>
+</ul>
+<h3>GARDEZ LE RYTHME</h3>
+<ul>
+  <li>Notification « Phrasal verb du jour »</li>
+  <li>Rappel d'entraînement à l'heure de votre choix</li>
+  <li>Thème clair et sombre</li>
+</ul>
+<p>Idéal pour les apprenants de niveau intermédiaire (B1–C1), pour préparer un examen d'anglais et pour tous ceux qui veulent comprendre les anglophones et parler naturellement.</p>
+<p>L'application est gratuite et affiche des publicités ; vous pouvez les supprimer par un achat unique.</p>
+<h3>Langues de l&#x27;application</h3>
+<ul class="langs">
+  <li lang="en">English</li>
+  <li lang="ru">Русский</li>
+  <li lang="es">Español</li>
+  <li lang="pt">Português</li>
+  <li lang="de">Deutsch</li>
+  <li lang="fr">Français</li>
+  <li lang="it">Italiano</li>
+  <li lang="uk">Українська</li>
+</ul>
+<p class="meta">Android · Gratuit · <a href="../../phrasal/privacy.html" hreflang="en">Politique de confidentialité</a></p>
+</section>
+<div class="actions"><a class="btn" href="https://play.google.com/store/apps/details?id=com.boolawin.phrasal&amp;referrer=utm_source%3Dboolawin_site%26utm_medium%3Dwebsite%26utm_campaign%3Dphrasal_fr" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2.5v19l16-9.5z"/></svg>Disponible sur Google Play</a><a class="btn ghost" href="../../fr/">Toutes les applications</a></div>
+</div>
+</div>
+</main>
+<footer><div class="wrap">
+  <span>© Boolawin · De petites applications pour apprendre l&#x27;anglais</span>
+  <span><a href="../../fr/">Toutes les applications</a> · <a href="mailto:boolawin.aid@gmail.com">boolawin.aid@gmail.com</a></span>
+</div></footer>
+</body>
+</html>

@@ -6,6 +6,16 @@
   <title>English Idioms: Day by Day — Android app</title>
   <meta name="description" content="One English idiom a day: meaning, story, examples and fun practice">
   <link rel="canonical" href="https://boolavin.github.io/idioms/">
+  <link rel="alternate" hreflang="en" href="https://boolavin.github.io/idioms/">
+  <link rel="alternate" hreflang="es" href="https://boolavin.github.io/es/idioms/">
+  <link rel="alternate" hreflang="fr" href="https://boolavin.github.io/fr/idioms/">
+  <link rel="alternate" hreflang="ru" href="https://boolavin.github.io/ru/idioms/">
+  <link rel="alternate" hreflang="uk" href="https://boolavin.github.io/uk/idioms/">
+  <link rel="alternate" hreflang="de" href="https://boolavin.github.io/de/idioms/">
+  <link rel="alternate" hreflang="id" href="https://boolavin.github.io/id/idioms/">
+  <link rel="alternate" hreflang="tr" href="https://boolavin.github.io/tr/idioms/">
+  <link rel="alternate" hreflang="pt" href="https://boolavin.github.io/pt/idioms/">
+  <link rel="alternate" hreflang="x-default" href="https://boolavin.github.io/idioms/">
   <meta property="og:title" content="English Idioms: Day by Day — Android app">
   <meta property="og:url" content="https://boolavin.github.io/idioms/">
   <meta property="og:type" content="website">
@@ -32,10 +42,28 @@ body { margin: 0; background: var(--bg); color: var(--text); overflow-wrap: anyw
 a { color: var(--accent); text-decoration: none; } a:hover { text-decoration: underline; }
 .wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
 .narrow { max-width: 780px; }
+.col { max-width: 780px; }
 header.top { padding: 18px 0 0; }
+header.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .brand { display: inline-flex; align-items: center; gap: 10px; color: var(--text); font-weight: 700; font-size: 18px; }
 .brand:hover { text-decoration: none; }
 .brand img { width: 30px; height: 30px; }
+details.lang { position: relative; font-size: 15px; }
+details.lang summary { list-style: none; cursor: pointer; padding: 6px 12px; border: 1px solid var(--line);
+                       border-radius: 10px; color: var(--muted); user-select: none; }
+details.lang summary::-webkit-details-marker { display: none; }
+details.lang summary svg { width: 15px; height: 15px; vertical-align: -2px; margin-right: 6px; fill: none;
+                           stroke: currentColor; stroke-width: 1.6; }
+details.lang[open] summary { color: var(--text); }
+details.lang .menu { position: absolute; right: 0; top: calc(100% + 6px); z-index: 5; background: var(--card);
+                     border: 1px solid var(--line); border-radius: 12px; box-shadow: var(--shadow);
+                     padding: 6px; min-width: 190px; display: grid; }
+details.lang .menu a { color: var(--text); padding: 6px 10px; border-radius: 8px; }
+details.lang .menu a:hover { background: var(--soft); text-decoration: none; }
+details.lang .menu a[aria-current] { font-weight: 700; }
+.suggest { display: none; margin: 14px 0 0; padding: 10px 14px; border-radius: 12px; background: var(--soft); font-size: 15px; }
+.suggest.on { display: flex; justify-content: space-between; gap: 12px; align-items: center; }
+.suggest button { background: none; border: 0; color: var(--muted); font-size: 18px; cursor: pointer; line-height: 1; }
 .hero { padding: 40px 0 12px; }
 .hero h1 { font-size: clamp(30px, 5vw, 46px); line-height: 1.15; margin: 0 0 14px; letter-spacing: -.02em; }
 .hero p { font-size: 19px; color: var(--muted); margin: 0; max-width: 660px; }
@@ -62,7 +90,6 @@ h2.section { font-size: 22px; margin: 40px 0 16px; }
 .btn:hover { text-decoration: none; filter: brightness(1.08); }
 .btn svg { width: 15px; height: 15px; fill: currentColor; }
 .more { font-weight: 600; font-size: 15px; padding: 10px 4px; }
-.col { max-width: 780px; }
 .btn.ghost { background: transparent; color: var(--accent); border: 1px solid var(--line); }
 .soon { display: inline-block; padding: 8px 14px; border-radius: 12px; background: var(--soft);
         color: var(--muted); font-size: 14px; font-weight: 600; }
@@ -92,11 +119,43 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: s
 <body>
 <header class="top"><div class="wrap">
   <a class="brand" href="../"><img src="../favicon.svg" alt="">Boolawin</a>
+  <details class="lang"><summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg>English</summary>
+    <nav class="menu">
+      <a href="../idioms/" lang="en" hreflang="en" aria-current="page">English</a>
+      <a href="../es/idioms/" lang="es" hreflang="es">Español</a>
+      <a href="../fr/idioms/" lang="fr" hreflang="fr">Français</a>
+      <a href="../ru/idioms/" lang="ru" hreflang="ru">Русский</a>
+      <a href="../uk/idioms/" lang="uk" hreflang="uk">Українська</a>
+      <a href="../de/idioms/" lang="de" hreflang="de">Deutsch</a>
+      <a href="../id/idioms/" lang="id" hreflang="id">Bahasa Indonesia</a>
+      <a href="../tr/idioms/" lang="tr" hreflang="tr">Türkçe</a>
+      <a href="../pt/idioms/" lang="pt" hreflang="pt">Português</a>
+    </nav></details>
 </div></header>
+<div class="wrap"><div id="suggest" class="suggest"><a href="#"></a><button type="button" aria-label="Close">×</button></div></div>
+<script>
+(function () {
+  var offer = {"es": ["../es/idioms/", "Esta página está disponible en español"], "fr": ["../fr/idioms/", "Cette page existe en français"], "ru": ["../ru/idioms/", "Эта страница есть на русском"], "uk": ["../uk/idioms/", "Ця сторінка є українською"], "de": ["../de/idioms/", "Diese Seite gibt es auch auf Deutsch"], "id": ["../id/idioms/", "Halaman ini tersedia dalam bahasa Indonesia"], "tr": ["../tr/idioms/", "Bu sayfanın Türkçesi de var"], "pt": ["../pt/idioms/", "Esta página está disponível em português"]}, box = document.getElementById('suggest');
+  if (!box || sessionStorage.getItem('suggest-off')) return;
+  var langs = navigator.languages || [navigator.language || ''];
+  for (var i = 0; i < langs.length; i++) {
+    var code = (langs[i] || '').slice(0, 2).toLowerCase();
+    if (code === 'en') return;
+    if (offer[code]) {
+      box.querySelector('a').href = offer[code][0];
+      box.querySelector('a').textContent = offer[code][1];
+      box.querySelector('a').lang = code;
+      box.className = 'suggest on';
+      box.querySelector('button').onclick = function () { box.className = 'suggest'; sessionStorage.setItem('suggest-off', '1'); };
+      return;
+    }
+  }
+})();
+</script>
 <main>
 <div class="wrap">
 <section class="app-hero">
-  <img src="icon.png" alt="" width="112" height="112">
+  <img src="../idioms/icon.png" alt="" width="112" height="112">
   <div>
     <h1>English Idioms: Day by Day</h1>
     <p>One English idiom a day: meaning, story, examples and fun practice</p>
@@ -104,14 +163,14 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: s
   </div>
 </section>
 <div class="shots">
-  <img src="shots/01.webp" alt="Screenshot 1 of English Idioms: Day by Day" loading="lazy" width="432" height="768">
-  <img src="shots/02.webp" alt="Screenshot 2 of English Idioms: Day by Day" loading="lazy" width="432" height="768">
-  <img src="shots/03.webp" alt="Screenshot 3 of English Idioms: Day by Day" loading="lazy" width="432" height="768">
-  <img src="shots/04.webp" alt="Screenshot 4 of English Idioms: Day by Day" loading="lazy" width="432" height="768">
-  <img src="shots/05.webp" alt="Screenshot 5 of English Idioms: Day by Day" loading="lazy" width="432" height="768">
-  <img src="shots/06.webp" alt="Screenshot 6 of English Idioms: Day by Day" loading="lazy" width="432" height="768">
-  <img src="shots/07.webp" alt="Screenshot 7 of English Idioms: Day by Day" loading="lazy" width="432" height="768">
-  <img src="shots/08.webp" alt="Screenshot 8 of English Idioms: Day by Day" loading="lazy" width="432" height="768">
+  <img src="../idioms/shots/01.webp" alt="Screenshot 1: English Idioms: Day by Day" loading="lazy" width="432" height="768">
+  <img src="../idioms/shots/02.webp" alt="Screenshot 2: English Idioms: Day by Day" loading="lazy" width="432" height="768">
+  <img src="../idioms/shots/03.webp" alt="Screenshot 3: English Idioms: Day by Day" loading="lazy" width="432" height="768">
+  <img src="../idioms/shots/04.webp" alt="Screenshot 4: English Idioms: Day by Day" loading="lazy" width="432" height="768">
+  <img src="../idioms/shots/05.webp" alt="Screenshot 5: English Idioms: Day by Day" loading="lazy" width="432" height="768">
+  <img src="../idioms/shots/06.webp" alt="Screenshot 6: English Idioms: Day by Day" loading="lazy" width="432" height="768">
+  <img src="../idioms/shots/07.webp" alt="Screenshot 7: English Idioms: Day by Day" loading="lazy" width="432" height="768">
+  <img src="../idioms/shots/08.webp" alt="Screenshot 8: English Idioms: Day by Day" loading="lazy" width="432" height="768">
 </div>
 <div class="col">
 <section class="desc">
@@ -151,18 +210,18 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: s
 <p>No subscriptions and no paywall.</p>
 <h3>App languages</h3>
 <ul class="langs">
-  <li>English</li>
-  <li>Russian</li>
-  <li>Ukrainian</li>
-  <li>Spanish</li>
-  <li>Portuguese</li>
-  <li>French</li>
-  <li>German</li>
-  <li>Turkish</li>
-  <li>Indonesian</li>
-  <li>Vietnamese</li>
+  <li lang="en">English</li>
+  <li lang="ru">Русский</li>
+  <li lang="uk">Українська</li>
+  <li lang="es">Español</li>
+  <li lang="pt">Português</li>
+  <li lang="fr">Français</li>
+  <li lang="de">Deutsch</li>
+  <li lang="tr">Türkçe</li>
+  <li lang="id">Bahasa Indonesia</li>
+  <li lang="vi">Tiếng Việt</li>
 </ul>
-<p class="meta">Android · Free · <a href="privacy.html">Privacy policy</a></p>
+<p class="meta">Android · Free · <a href="../idioms/privacy.html" hreflang="en">Privacy policy</a></p>
 </section>
 <div class="actions"><span class="soon">Coming soon to Google Play</span><a class="btn ghost" href="../">All apps</a></div>
 </div>
