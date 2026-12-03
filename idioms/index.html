@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>English Idioms: Day by Day — Android app</title>
+  <meta name="description" content="One English idiom a day: meaning, story, examples and fun practice">
+  <link rel="canonical" href="https://boolavin.github.io/idioms/">
+  <meta property="og:title" content="English Idioms: Day by Day — Android app">
+  <meta property="og:url" content="https://boolavin.github.io/idioms/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Boolawin">
+  <meta property="og:description" content="One English idiom a day: meaning, story, examples and fun practice">
+  <meta property="og:image" content="https://boolavin.github.io/idioms/feature.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <meta name="color-scheme" content="light dark">
+  <style>
+:root {
+  --bg: #f6f7fb; --card: #fff; --text: #1b1d28; --muted: #5d6275; --line: #e4e6ef;
+  --accent: #3b5bdb; --accent-text: #fff; --soft: #eef1fd;
+  --shadow: 0 1px 2px rgba(20,24,40,.06), 0 8px 24px rgba(20,24,40,.06);
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #111318; --card: #1b1e26; --text: #e8e9ee; --muted: #a2a7b8; --line: #2c303b;
+          --accent: #8ea6ff; --accent-text: #0d1020; --soft: #222838; --shadow: none; }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--text); overflow-wrap: anywhere;
+       font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+a { color: var(--accent); text-decoration: none; } a:hover { text-decoration: underline; }
+.wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+.narrow { max-width: 780px; }
+header.top { padding: 18px 0 0; }
+.brand { display: inline-flex; align-items: center; gap: 10px; color: var(--text); font-weight: 700; font-size: 18px; }
+.brand:hover { text-decoration: none; }
+.brand img { width: 30px; height: 30px; }
+.hero { padding: 40px 0 12px; }
+.hero h1 { font-size: clamp(30px, 5vw, 46px); line-height: 1.15; margin: 0 0 14px; letter-spacing: -.02em; }
+.hero p { font-size: 19px; color: var(--muted); margin: 0; max-width: 660px; }
+.points { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin: 28px 0 0; }
+.point { background: var(--soft); border-radius: 16px; padding: 16px 18px; }
+.point b { display: block; margin-bottom: 2px; }
+.point span { color: var(--muted); font-size: 15px; }
+h2.section { font-size: 22px; margin: 40px 0 16px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 20px; overflow: hidden;
+        box-shadow: var(--shadow); display: flex; flex-direction: column; }
+.card .banner { display: block; aspect-ratio: 1024 / 500; background: var(--soft); }
+.card .banner img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.card .body { padding: 18px 20px 20px; display: flex; flex-direction: column; gap: 12px; flex: 1; }
+.app-head { display: flex; align-items: center; gap: 14px; }
+.app-head img { width: 56px; height: 56px; border-radius: 14px; flex: none; }
+.app-head h3 { margin: 0; font-size: 18px; line-height: 1.3; }
+.app-head h3 a { color: var(--text); }
+.meta { color: var(--muted); font-size: 14px; }
+.card p.short { margin: 0; flex: 1; }
+.actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 0; }
+.btn { display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 12px;
+       background: var(--accent); color: var(--accent-text); font-weight: 600; font-size: 15px; }
+.btn:hover { text-decoration: none; filter: brightness(1.08); }
+.btn svg { width: 15px; height: 15px; fill: currentColor; }
+.more { font-weight: 600; font-size: 15px; padding: 10px 4px; }
+.col { max-width: 780px; }
+.btn.ghost { background: transparent; color: var(--accent); border: 1px solid var(--line); }
+.soon { display: inline-block; padding: 8px 14px; border-radius: 12px; background: var(--soft);
+        color: var(--muted); font-size: 14px; font-weight: 600; }
+.app-hero { display: flex; gap: 22px; align-items: center; padding: 28px 0 4px; flex-wrap: wrap; }
+.app-hero > img { width: 112px; height: 112px; border-radius: 26px; box-shadow: var(--shadow); }
+.app-hero h1 { margin: 0 0 6px; font-size: clamp(26px, 4vw, 36px); line-height: 1.2; letter-spacing: -.01em; }
+.app-hero p { margin: 0 0 14px; color: var(--muted); font-size: 18px; }
+.shots { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 20px 2px 16px; }
+.shots img { height: 440px; width: auto; border-radius: 16px; scroll-snap-align: start; border: 1px solid var(--line); }
+.desc { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 6px 28px 18px; margin: 12px 0 20px; }
+.desc h3 { font-size: 14px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin: 24px 0 6px; }
+.desc ul { padding-left: 20px; } .desc li { margin: 4px 0; }
+.langs { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 16px; padding: 0 !important; list-style: none; }
+.langs li { background: var(--soft); border-radius: 999px; padding: 3px 12px; font-size: 14px; margin: 0; }
+.doc { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 10px 28px 24px; margin: 24px 0; }
+.doc h1 { font-size: 28px; line-height: 1.25; } .doc h2 { font-size: 19px; margin-top: 1.6em; }
+footer { border-top: 1px solid var(--line); margin-top: 48px; padding: 24px 0 40px; color: var(--muted); font-size: 14px; }
+footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; }
+@media (max-width: 560px) {
+  .shots img { height: 360px; }
+  .desc, .doc { padding-left: 18px; padding-right: 18px; }
+  .app-hero > img { width: 88px; height: 88px; border-radius: 20px; }
+}
+</style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "English Idioms: Day by Day", "description": "One English idiom a day: meaning, story, examples and fun practice", "operatingSystem": "Android", "applicationCategory": "EducationalApplication", "image": "https://boolavin.github.io/idioms/icon.png", "url": "https://boolavin.github.io/idioms/", "inLanguage": ["en", "ru", "uk", "es", "pt", "fr", "de", "tr", "id", "vi"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Boolawin", "url": "https://boolavin.github.io/"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../"><img src="../favicon.svg" alt="">Boolawin</a>
+</div></header>
+<main>
+<div class="wrap">
+<section class="app-hero">
+  <img src="icon.png" alt="" width="112" height="112">
+  <div>
+    <h1>English Idioms: Day by Day</h1>
+    <p>One English idiom a day: meaning, story, examples and fun practice</p>
+    <div class="actions"><span class="soon">Coming soon to Google Play</span></div>
+  </div>
+</section>
+<div class="shots">
+  <img src="shots/01.webp" alt="Screenshot 1 of English Idioms: Day by Day" loading="lazy" width="432" height="768">
+  <img src="shots/02.webp" alt="Screenshot 2 of English Idioms: Day by Day" loading="lazy" width="432" height="768">
+  <img src="shots/03.webp" alt="Screenshot 3 of English Idioms: Day by Day" loading="lazy" width="432" height="768">
+  <img src="shots/04.webp" alt="Screenshot 4 of English Idioms: Day by Day" loading="lazy" width="432" height="768">
+  <img src="shots/05.webp" alt="Screenshot 5 of English Idioms: Day by Day" loading="lazy" width="432" height="768">
+  <img src="shots/06.webp" alt="Screenshot 6 of English Idioms: Day by Day" loading="lazy" width="432" height="768">
+  <img src="shots/07.webp" alt="Screenshot 7 of English Idioms: Day by Day" loading="lazy" width="432" height="768">
+  <img src="shots/08.webp" alt="Screenshot 8 of English Idioms: Day by Day" loading="lazy" width="432" height="768">
+</div>
+<div class="col">
+<section class="desc">
+<p>Learn one English idiom a day — and finally use it in real conversation.</p>
+<p>"Break the ice", "under the weather", "spill the beans"… Idioms make English sound natural, but they are hard to remember from a list. English Idioms: Day by Day turns them into a short daily habit: read the idiom, hear it, practise it, and meet it again later until it sticks.</p>
+<h3>HOW IT WORKS</h3>
+<ul>
+  <li>Every day you get a new idiom of the day</li>
+  <li>Read its card: meaning, where it comes from, real examples and how to use it</li>
+  <li>Listen to the idiom and the examples</li>
+  <li>Practise in a few minutes — idioms you met before come back for review</li>
+</ul>
+<h3>KEY FEATURES</h3>
+<ul>
+  <li>144 popular idioms in 12 topics: weather, colours, animals, food, body, money, work, time, feelings, communication, problems and relationships</li>
+  <li>Levels B1 to C1 marked on every idiom</li>
+  <li>11 kinds of exercises, from easy to hard: choose the meaning, listen, complete a dialogue, fill the gap, find the wrong word, build the idiom, spell it and type it yourself</li>
+  <li>Topic tests: 12 questions, get 10 right and win the trophy</li>
+  <li>60-second blitz: beat your own record</li>
+  <li>See whether an idiom is informal, neutral or playful</li>
+  <li>Smart reviews: every idiom comes back after 1, 3, 7, 16 and 35 days, just before you forget it</li>
+  <li>Your pace: 1, 3 or 5 new idioms a day, 5 to 20 questions</li>
+  <li>Clear explanation after every answer</li>
+  <li>Mistakes come back at the end of the practice and in "To review" until you get them right</li>
+  <li>Practice for today, a day streak with a weekly streak freeze, and a daily reminder at the time you choose</li>
+  <li>Phrasebook: search all idioms, save your favourites ★</li>
+  <li>Home-screen widget with the idiom of the day</li>
+  <li>Explanations in English, Russian or Ukrainian — with "Show in English" to see the original</li>
+  <li>Share the idiom of the day with friends</li>
+  <li>Works offline; light and dark themes</li>
+</ul>
+<h3>WHY IDIOMS?</h3>
+<p>Native speakers use idioms all the time — in films, songs, at work and in everyday chat. Knowing them helps you understand people better and sound more natural, and it helps in exams like IELTS, TOEFL and Cambridge English.</p>
+<h3>A LITTLE EVERY DAY</h3>
+<p>One idiom and a short practice a day is enough. In three months you will know about ninety idioms — and really remember them.</p>
+<h3>FREE</h3>
+<p>No subscriptions and no paywall.</p>
+<h3>App languages</h3>
+<ul class="langs">
+  <li>English</li>
+  <li>Russian</li>
+  <li>Ukrainian</li>
+  <li>Spanish</li>
+  <li>Portuguese</li>
+  <li>French</li>
+  <li>German</li>
+  <li>Turkish</li>
+  <li>Indonesian</li>
+  <li>Vietnamese</li>
+</ul>
+<p class="meta">Android · Free · <a href="privacy.html">Privacy policy</a></p>
+</section>
+<div class="actions"><span class="soon">Coming soon to Google Play</span><a class="btn ghost" href="../">All apps</a></div>
+</div>
+</div>
+</main>
+<footer><div class="wrap">
+  <span>© Boolawin · Small, focused apps for learning English</span>
+  <span><a href="../">All apps</a> · <a href="mailto:boolawin.aid@gmail.com">boolawin.aid@gmail.com</a></span>
+</div></footer>
+</body>
+</html>
